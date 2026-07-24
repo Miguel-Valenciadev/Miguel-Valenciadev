@@ -127,6 +127,7 @@ Backend construido con Express 5, cors, dotenv, mysql2 y nodemon para el entorno
 **Infraestructura:** Backend + MySQL desplegados en **Railway**, frontend estático (Vite build) desplegado en **Render**, con CORS configurado por variables de entorno entre ambos servicios.
 
 📌 **NOUSIA:** https://nousia-frontend.onrender.com/
+
 📌 **Vento:**  https://vento-j3zx.onrender.com
 
 <br>
