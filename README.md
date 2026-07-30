@@ -74,7 +74,6 @@ Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfrut
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
-
 ### Herramientas y entornos
 
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -90,13 +89,12 @@ Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfrut
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=1035222&show_icons=true&theme=midnight-purple&hide_border=true&cache_seconds=86400"/>
-
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=1035222&show_icons=true&theme=midnight-purple&hide_border=true&cache_seconds=86400"/>
 <img height="180em" src="https://github-readme-streak-stats-eight.vercel.app/?user=1035222&theme=midnight-purple&hide_border=true"/>
 
 <br><br>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1035222&layout=compact&theme=midnight-purple&hide_border=true&cache_seconds=86400"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=1035222&layout=compact&theme=midnight-purple&hide_border=true&cache_seconds=86400"/>
 
 <br><br>
 
@@ -130,7 +128,7 @@ Backend construido con Express 5, cors, dotenv, mysql2 y nodemon para el entorno
 
 📌 **NOUSIA:** https://nousia-frontend.onrender.com/
 
-📌 **Vento:**  https://vento-j3zx.onrender.com
+📌 **Vento:** https://vento-j3zx.onrender.com
 
 <br>
 
