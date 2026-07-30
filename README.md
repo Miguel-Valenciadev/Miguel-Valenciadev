@@ -30,7 +30,7 @@ Soy estudiante de Ingeniería Informática con interés particular en **ingenier
 
 Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfruto trabajando con datos — desde modelado en SQL/NoSQL hasta visualización en Power BI.
 
-- 🌐 Mi portafolio: **[1035222.github.io/Mi-portafolio-](https://1035222.github.io/Mi-portafolio-/)**
+- 🌐 Mi portafolio: **[1035222.github.io/Mi-portafolio-](https://portafoliomvc.netlify.app/)**
 - 🔭 Actualmente desarrollando **NOUSIA**, una plataforma académica modular (más abajo 👇)
 - 🌱 Aprendiendo constantemente sobre arquitectura de software y buenas prácticas backend
 - 💬 Abierto a colaborar en proyectos de desarrollo web full-stack
