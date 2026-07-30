@@ -6,7 +6,7 @@
 
 <br>
 
-<a href="https://1035222.github.io/Mi-portafolio-/" target="_blank">
+<a href="https://portafoliomvc.netlify.app/" target="_blank">
 <img src="https://img.shields.io/badge/Portafolio-Ver%20sitio-7F3FBF?style=for-the-badge&logo=googlechrome&logoColor=white">
 </a>
 
