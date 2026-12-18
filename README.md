@@ -134,9 +134,16 @@ Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfrut
 - 📌 **Backend:** https://github.com/Miguel-Valenciadev/cyberscore-pyme-backend_test
 - 📌 **Frontend:** https://github.com/Miguel-Valenciadev/cyberscore-frontend_test
 
+### 📡 StayGuard
+
+**StayGuard** es un software diseñado para integrarse con un dispositivo IoT de monitoreo de ruido orientado a alojamientos tipo Airbnb, permitiendo supervisar los niveles de ruido en las propiedades.
+
+- 📌 **Frontend:** https://github.com/Miguel-Valenciadev/stayguard
+- 📌 **Backend:** https://github.com/Miguel-Valenciadev/backend-Stayguard
+
 ### 🤝 Red de Trabajo
 
-**Red de Trabajo** es una aplicación móvil diseñada para conectar a personas que ofrecen servicios con quienes los necesitan dentro de la ciudad, facilitando el encuentro entre oferta y demanda de cualquier tipo de servicio de forma práctica.
+**Red de Trabajo** es una aplicación diseñada para conectar a personas que ofrecen servicios con quienes los necesitan dentro de la ciudad, facilitando el encuentro entre oferta y demanda de cualquier tipo de servicio de forma práctica.
 
 - 📌 **Frontend / App:** https://github.com/Miguel-Valenciadev/red-de-trabajo
 - 📌 **API / Backend:** https://github.com/Miguel-Valenciadev/red-de-trabajo-api
