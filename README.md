@@ -2,7 +2,7 @@
 
 # Hola, soy Miguel Valencia 👋
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica;Apasionado+por+la+Ingenier%C3%ADa+de+Software;Full+Stack+%7C+React+%2B+Node.js+%2B+SQL%2FNoSQL;Siempre+aprendiendo+algo+nuevo+%F0%9F%9A%80&font=Fira%20Code&center=true&width=600&height=45&color=7F3FBF&vCenter=true&size=22" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica;Apasionado+por+la+Ingenier%C3%ADa+de+Software;Full+Stack+%7C+React+%2B+Node.js+%2B+SQL%2FNoSQL;QA+%26+Calidad+%7C+TDD+%7C+SonarQube+%7C+Serenity+BDD;Siempre+aprendiendo+algo+nuevo+%F0%9F%9A%80&font=Fira%20Code&center=true&width=600&height=45&color=7F3FBF&vCenter=true&size=22" alt="Typing SVG" />
 
 <br>
 
@@ -26,13 +26,14 @@
 
 ## 🧑‍💻 Sobre mí
 
-Soy estudiante de Ingeniería Informática con interés particular en **ingeniería de software**: arquitectura limpia, buenas prácticas y el proceso completo de construcción de un producto, desde la base de datos hasta la interfaz.
+Soy estudiante de Ingeniería Informática con interés particular en **ingeniería de software**: arquitectura limpia, buenas prácticas, aseguramiento de la calidad y el proceso completo de construcción de un producto, desde la base de datos hasta la interfaz.
 
 Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfruto trabajando con datos — desde modelado en SQL/NoSQL hasta visualización en Power BI.
 
 - 🌐 Mi portafolio: **[Ver portafolio](https://portafoliomvc.netlify.app/)**
-- 🔭 Actualmente desarrollando **NOUSIA**, una plataforma académica modular (más abajo 👇)
-- 🌱 Aprendiendo constantemente sobre arquitectura de software y buenas prácticas backend
+- 🔭 Actualmente desarrollando **CyberScore** (más abajo 👇)
+- 🧪 Aplicando **TDD**, análisis estático con **SonarQube** y pruebas automatizadas con **Serenity BDD** y **Gherkin**
+- 🌱 Aprendiendo constantemente sobre arquitectura de software, ingeniería de software, SDD, Calidad y buenas prácticas backend
 - 💬 Abierto a colaborar en proyectos de desarrollo web full-stack
 
 <br>
@@ -62,6 +63,18 @@ Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfrut
 ![MongoDB Atlas](https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
+### 🧪 Calidad de software y pruebas (QA)
+
+![TDD](https://img.shields.io/badge/TDD-Desarrollo%20Guiado%20por%20Pruebas-7F3FBF?style=for-the-badge)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Serenity BDD](https://img.shields.io/badge/Serenity%20BDD-0A66C2?style=for-the-badge)
+![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
+![Gherkin](https://img.shields.io/badge/Gherkin-Lenguaje%20Natural-23D96C?style=for-the-badge)
+
+- **Análisis estático y desarrollo:** escritura de código aplicando **TDD** y verificación de calidad y código estático con **SonarQube**.
+- **Pruebas automatizadas:** automatización de escenarios de aceptación en **IntelliJ IDEA** utilizando **Serenity BDD**, **Cucumber** y **Gherkin** (lenguaje natural).
+
 ### Datos y análisis
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -89,12 +102,12 @@ Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfrut
 
 <div align="center">
 
-<img height="180em" src="https://github-stats-extended.vercel.app/api?username=1035222&show_icons=true&theme=midnight-purple&hide_border=true&cache_seconds=86400"/>
-<img height="180em" src="https://github-readme-streak-stats-eight.vercel.app/?user=1035222&theme=midnight-purple&hide_border=true"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=Miguel-Valenciadev&show_icons=true&theme=midnight-purple&hide_border=true&cache_seconds=86400"/>
+<img height="180em" src="https://github-readme-streak-stats-eight.vercel.app/?user=Miguel-Valenciadev&theme=midnight-purple&hide_border=true"/>
 
 <br><br>
 
-<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=1035222&layout=compact&theme=midnight-purple&hide_border=true&cache_seconds=86400"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Miguel-Valenciadev&layout=compact&theme=midnight-purple&hide_border=true&cache_seconds=86400"/>
 
 <br><br>
 
@@ -106,27 +119,27 @@ Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfrut
 
 ## 📈 Actividad
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=1035222&custom_title=Actividad%20en%20GitHub&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=7F3FBF&title_color=FFFFFF&area=true&cache_seconds=86400)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Miguel-Valenciadev&custom_title=Actividad%20en%20GitHub&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=7F3FBF&title_color=FFFFFF&area=true&cache_seconds=86400)
 
 <br>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
-## 🚀 Proyecto destacado: NOUSIA
+## 🚀 Proyectos destacados
 
-Plataforma académica modular full-stack (React + Node.js/Express + MySQL), organizada por roles institucionales:
+### 🛡️ CyberScore
 
-| Módulo | Rol | Función |
-|--------|-----|---------|
-| 🟢 **SONAR** | Estudiante | Notas, tareas, horarios y certificados |
-| 🔵 **SAICO** | Docente | Grupos, asignaciones, entregas y calificaciones |
-| 🟣 **ZAFIRO** | Administración / Soporte | Usuarios, roles, tickets, reportes y horarios |
+**CyberScore** es un software de seguridad pensado para pequeñas y medianas empresas (PYMES) que no cuentan con un experto en ciberseguridad. La plataforma realiza un escaneo pasivo de la URL de un sitio web para evaluar su postura básica de seguridad de forma sencilla y accesible.
 
-Backend construido con Express 5, cors, dotenv, mysql2 y nodemon para el entorno de desarrollo. Autenticación JWT firmada manualmente con HMAC SHA-256, hash de contraseñas con `crypto.scrypt`, validación con Zod, rate limiting personalizado, e integración con la API de OpenAI para un asistente académico con fallback local.
+- 📌 **Backend:** https://github.com/Miguel-Valenciadev/cyberscore-pyme-backend_test
+- 📌 **Frontend:** https://github.com/Miguel-Valenciadev/cyberscore-frontend_test
 
-**Infraestructura:** Backend + MySQL desplegados en **Railway**, frontend estático (Vite build) desplegado en **Render**, con CORS configurado por variables de entorno entre ambos servicios.
+### 🤝 Red de Trabajo
 
-📌 **NOUSIA:** https://nousia-frontend.onrender.com/
+**Red de Trabajo** es una aplicación móvil diseñada para conectar a personas que ofrecen servicios con quienes los necesitan dentro de la ciudad, facilitando el encuentro entre oferta y demanda de cualquier tipo de servicio de forma práctica.
+
+- 📌 **Frontend / App:** https://github.com/Miguel-Valenciadev/red-de-trabajo
+- 📌 **API / Backend:** https://github.com/Miguel-Valenciadev/red-de-trabajo-api
 
 📌 **Vento:** https://vento-j3zx.onrender.com
 
@@ -138,7 +151,7 @@ Backend construido con Express 5, cors, dotenv, mysql2 y nodemon para el entorno
 
 ### 📫 Contáctame
 
-<a href="https://1035222.github.io/Mi-portafolio-/" target="_blank">
+<a href="https://portafoliomvc.netlify.app/" target="_blank">
 <img src="https://img.shields.io/badge/Portafolio-Ver%20sitio-7F3FBF?style=for-the-badge&logo=googlechrome&logoColor=white">
 </a>
 
