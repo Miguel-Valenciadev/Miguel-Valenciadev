@@ -143,7 +143,7 @@ Me muevo cómodo tanto en el desarrollo **frontend** como **backend**, y disfrut
 
 ### 🤝 Red de Trabajo
 
-**Red de Trabajo** es una aplicación diseñada para conectar a personas que ofrecen servicios con quienes los necesitan dentro de la ciudad, facilitando el encuentro entre oferta y demanda de cualquier tipo de servicio de forma práctica.
+**Red de Trabajo** es una aplicación diseñada para conectar a personas que ofrecen servicios con quienes los necesitan dentro de la ciudad, facilitando el encuentro entre oferta y demanda de cualquier tipo de servicio de forma práctica, se aplico de forma sencilla SDD para la planeación e implementación del software por tareas, utilizando agentes.
 
 - 📌 **Frontend / App:** https://github.com/Miguel-Valenciadev/red-de-trabajo
 - 📌 **API / Backend:** https://github.com/Miguel-Valenciadev/red-de-trabajo-api
