@@ -125,7 +125,7 @@ Me muevo cómodo tanto en el desarrollo **frontend**, **backend** y **móvil**, 
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Miguel-Valenciadev&style=for-the-badge&color=7F3FBF"/>
+<img src="https://komarev.com/ghpvc/?username=1035222&style=for-the-badge&color=7F3FBF"/>
 
 </div>
 
